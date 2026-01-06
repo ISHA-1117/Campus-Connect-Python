@@ -1,0 +1,56 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Rohit",
+      "friends": [2, 3],
+      "joined_clubs": [101]
+    },
+    {
+      "id": 2,
+      "name": "Anita",
+      "friends": [1, 4],
+      "joined_clubs": [102]
+    },
+    {
+      "id": 3,
+      "name": "",
+      "friends": [1],
+      "joined_clubs": [101, 103]
+    },
+    {
+      "id": 4,
+      "name": "Neha",
+      "friends": [2, 2],
+      "joined_clubs": [104]
+    },
+    {
+      "id": 5,
+      "name": "Rohit",
+      "friends": [],
+      "joined_clubs": []
+    }
+  ],
+  "clubs": [
+    {
+      "id": 101,
+      "name": "AI Club"
+    },
+    {
+      "id": 102,
+      "name": "Robotics Club"
+    },
+    {
+      "id": 103,
+      "name": "Data Science Club"
+    },
+    {
+      "id": 104,
+      "name": "Web Dev Club"
+    },
+    {
+      "id": 104,
+      "name": "Web Development Society"
+    }
+  ]
+}
